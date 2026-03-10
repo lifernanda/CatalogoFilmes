@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Filmes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="catalogo">
+
+    <h1 class="title">Catálogo de Filmes 🎬</h1>
+
+    <form class="form-filme">
+        <input 
+        type="text" 
+        placeholder="Nome do filme"
+        id="nomeFilme"
+        required>
+
+    <select id="genero" required>
+        <option value="">Selecione o gênero</option>
+        <option value="Ação">Ação</option>
+        <option value="Comédia">Comédia</option>
+        <option value="Drama">Drama</option>
+        <option value="Terror">Terror</option>
+        <option value="Ficção Científica">Ficção Científica</option>
+        <option value="Romance">Romance</option>
+        <option value="Animação">Animação</option>
+    </select>
+
+        <button type="submit">
+            <img src="Imagens/botaoAdicionarFilme.png" alt="Adicionar filme">
+        </button>
+    </form>
+
+    <div class="lista-filmes">
+    </div>
+
+</main>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
